@@ -208,5 +208,5 @@ WheelBridge is released under the [Apache License 2.0](LICENSE). See `NOTICE` fo
 </div>
 
 <p align="center">
-  <sub>Made with &nbsp;<sub><img src="https://api.iconify.design/lucide/heart.svg?color=%233DDC97" width="14" height="14"></sub>&nbsp; by Bonevane</sub>
+  <sub>Made with &nbsp;<sub><img src="https://api.iconify.design/lucide/heart.svg?color=%233DDC97" width="14" height="14"></sub>&nbsp; by <a href="https://bonevane.dev">Bonevane (Rafay Ahmad)</a></sub>
 </p>
