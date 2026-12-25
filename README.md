@@ -13,7 +13,7 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Status-Working%20Prototype-3DDC97?style=for-the-badge&labelColor=143D2C" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Open%20Beta-3DDC97?style=for-the-badge&labelColor=143D2C" alt="Status" />
   <img src="https://img.shields.io/badge/Stack-Swift%20%7C%20C%20%7C%20Wine-3DDC97?style=for-the-badge&labelColor=143D2C" alt="Stack" />
   <img src="https://img.shields.io/badge/Platforms-macOS%2013%2B%20%7C%20Wine%206%2B-3DDC97?style=for-the-badge&labelColor=143D2C" alt="Platforms" />
 
